@@ -1,0 +1,88 @@
+.service-module {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.service-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.service-form label {
+  font-weight: 600;
+}
+
+.service-form input,
+.service-form select,
+.service-form textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.service-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.service-form h4 {
+  grid-column: 1 / -1;
+  margin-top: 16px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.service-form .form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.service-form .form-actions button {
+  padding: 8px 16px;
+  font-weight: bold;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.service-form .form-actions button:hover {
+  background: #e0e0e0;
+}
+
+/* Tablas de historial */
+.service-history .header,
+.sales-history .header,
+.service-history .row,
+.sales-history .row {
+  display: grid;
+  gap: 8px;
+  padding: 8px;
+}
+
+.service-history .header,
+.service-history .row {
+  grid-template-columns: 1fr 1fr 1fr 2fr 1fr;
+}
+
+.sales-history .header,
+.sales-history .row {
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.service-history .header,
+.sales-history .header {
+  font-weight: 700;
+  background: #f0f0f0;
+}
+
+.service-history .row:nth-child(odd),
+.sales-history .row:nth-child(odd) {
+  background: #fafafa;
+}

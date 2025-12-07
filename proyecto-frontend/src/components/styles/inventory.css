@@ -1,0 +1,12 @@
+.inventory-module { max-width: 900px; margin: 0 auto; padding: 16px; }
+.inventory-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.inventory-form label { font-weight: 600; }
+.inventory-form .form-actions { grid-column: 1 / -1; display: flex; gap: 8px; }
+.inventory-table .header, .inventory-table .row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  padding: 8px;
+}
+.inventory-table .header { font-weight: 700; background: #f0f0f0; }
+.inventory-table .row:nth-child(odd) { background: #fafafa; }

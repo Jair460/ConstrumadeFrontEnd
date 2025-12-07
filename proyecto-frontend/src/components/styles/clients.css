@@ -1,0 +1,12 @@
+.client-module { max-width: 800px; margin: 0 auto; padding: 16px; }
+.client-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.client-form label { font-weight: 600; }
+.client-form .form-actions { grid-column: 1 / -1; display: flex; gap: 8px; }
+.client-table .header, .client-table .row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 2fr 1fr;
+  gap: 8px;
+  padding: 8px;
+}
+.client-table .header { font-weight: 700; background: #f0f0f0; }
+.client-table .row:nth-child(odd) { background: #fafafa; }
